@@ -1,4 +1,4 @@
-### Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
+### Linux Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
 #### recommended use linux fresh installer, copy the scrypt into root folder :
 * cd ~
 * wget https://github.com/mbrocoin/mbrocoin/blob/master/doc/mbrocoin-build-ubuntu.sh
