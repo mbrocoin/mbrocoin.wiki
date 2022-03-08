@@ -3,7 +3,7 @@
 
 * cd ~
 * wget https://github.com/mbrocoin/mbrocoin/blob/master/doc/mbrocoin-build-ubuntu.sh
-* apt-get install dos2unix
+* sudo apt-get update && sudo apt-get install dos2unix -y
 * chmod +x mbrocoin-build-ubuntu.sh
 * dos2unix mbrocoin-build-ubuntu.sh
 * ./mbrocoin-build-ubuntu.sh
