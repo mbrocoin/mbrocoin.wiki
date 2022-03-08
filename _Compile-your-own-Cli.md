@@ -1,0 +1,8 @@
+Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
+recommended use linux fresh installer, copy the file into root folder :
+cd ~
+wget https://github.com/mbrocoin/mbrocoin/mbrocoin-build-ubuntu.sh
+apt-get install dos2unix
+chmod +x mbrocoin-build-ubuntu.sh
+dos2unix mbrocoin-build-ubuntu.sh
+./mbrocoin-build-ubuntu.sh
