@@ -1,4 +1,4 @@
-### Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
+### Linux Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
 #### recommended use linux fresh installer, run the scrypt into root folder :
 
 * cd ~
